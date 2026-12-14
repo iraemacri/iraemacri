@@ -16,8 +16,6 @@
 
 Profissional de Dados com 20 anos de experiência em tecnologia, sendo os últimos anos dedicados a Business Intelligence, engenharia de dados e automação de processos. Forte atuação no ecossistema de dados Microsoft: SQL Server (T-SQL, stored procedures, SQL Server Agent), SSIS para integração e cargas ETL, Power BI (DAX, Power Query, PBIX, PBIP/TMDL, Report Server e relatórios paginados), Azure e Power Platform. Também atuo com Python e SQL em PostgreSQL, BigQuery, Oracle, MySQL e Snowflake, com entregas em saúde pública, energia, indústria automotiva, telecomunicações e seguros. Conduzi migrações de dados entre nuvens (GCP para AWS + Snowflake), validações de Data Quality entre plataformas, modelagem dimensional (Star Schema) e automação de processos corporativos com Power Automate, Power Apps e SharePoint. Mais de 4 anos de experiência em liderança e facilitação de equipes multidisciplinares, com histórico de recuperação de sistemas críticos e redução de retrabalho operacional.
 
-Entregas em **saúde pública, energia, indústria automotiva, telecomunicações e seguros**: migrações de dados entre nuvens, validações de Data Quality, modelagem dimensional (Star Schema) e automações corporativas. Mais de **4 anos** liderando e facilitando equipes multidisciplinares, com histórico de recuperação de sistemas críticos.
-
 ---
 
 ### 🧰 Stack
